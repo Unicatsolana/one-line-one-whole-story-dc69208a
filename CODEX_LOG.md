@@ -17,3 +17,4 @@ verdict; causal chain opening->ending is the learning objective).
 REJECT any rewrite of A: Codex never writes final entry (§25d),
 and its weakness note is opinion without a minimal fix that
 preserves the plate-count mechanism. Confidence: moderate.
+Reviewer quality verdict: strong (11/12, voice 1/2).

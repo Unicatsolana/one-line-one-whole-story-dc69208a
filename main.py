@@ -1,3 +1,9 @@
+"""One Line, One Whole Story entry.
+
+Writes the single judged line to entry.txt in the output directory
+(OUTPUT_DIR env, default /output). Deterministic, stdlib only.
+"""
+
 import os
 
 ENTRY_TEXT = 'Every Sunday for nine years, Elias set two plates and told the empty chair about his week; in the tenth year he set three, because the neighbor who had been listening through the wall finally knocked.'
